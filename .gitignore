@@ -1,0 +1,25 @@
+# build output: bitstreams, ROM images, simulation runs and logs
+/build/
+/build_*/
+/build*.txt
+*.log
+*.vvp
+*.vcd
+*.fst
+*.fs
+*.img
+
+# Java
+*.class
+javac.*.args
+
+# Python
+__pycache__/
+*.pyc
+
+# editors and local settings
+.vscode/
+.idea/
+*.swp
+*~
+.claude/settings.local.json
